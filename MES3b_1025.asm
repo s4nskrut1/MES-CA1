@@ -1,0 +1,10 @@
+ORG 0000H
+
+MOV 40H, #50H
+MOV 30H, #40H
+
+MOV R0, #30H   
+MOV A, @R0      
+MOV R0, A
+MOV A, @R0
+END
